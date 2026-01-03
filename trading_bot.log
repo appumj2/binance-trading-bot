@@ -1,0 +1,16 @@
+2026-01-03 17:01:30,608 - INFO - Placing market order - Symbol: BTCUSDT, Side: BUY, Quantity: 0.001
+2026-01-03 17:01:30,609 - INFO - Demo mode - Market order simulated: {
+  "orderId": 123456789,
+  "symbol": "BTCUSDT",
+  "side": "BUY",
+  "type": "MARKET",
+  "time": 1767439890608,
+  "status": "FILLED",
+  "price": "41000.00",
+  "origQty": "0.001",
+  "executedQty": "0.001",
+  "cummulativeQuoteQty": "41.0",
+  "timeInForce": "GTC"
+}
+2026-01-03 17:01:30,609 - INFO - Fetching account information
+2026-01-03 17:01:30,610 - INFO - Demo mode - Account info simulated
